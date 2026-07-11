@@ -1,0 +1,23 @@
+# compiled output
+/dist
+/node_modules
+
+# IDEs and editors
+/.idea
+/.vscode
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# environment variables
+.env
+.env.development
+.env.test
+.env.production
+.env.local
+
+# OS files
+.DS_Store
+Thumbs.db
